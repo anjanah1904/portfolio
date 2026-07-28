@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anjanah D | Project Manager at Google</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            bg: '#0B0F19',
+                            card: '#111827',
+                            border: '#1F2937',
+                            accent: '#0284C7',
+                            accentHover: '#0369A1',
+                            textMuted: '#9CA3AF',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-bg text-slate-100 font-sans antialiased selection:bg-brand-accent selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-brand-bg/80 backdrop-blur-md border-b border-brand-border">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#home" class="text-xl font-bold tracking-tight text-white flex items-center gap-2">
+                <span>ANJANAH D.</span>
+                <span class="inline-block w-2 h-2 rounded-full bg-brand-accent"></span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+                <a href="#home" class="hover:text-brand-accent transition-colors">Home</a>
+                <a href="#about" class="hover:text-brand-accent transition-colors">About</a>
+                <a href="#work" class="hover:text-brand-accent transition-colors">Work</a>
+                <a href="#experience" class="hover:text-brand-accent transition-colors">Experience</a>
+                <a href="#skills" class="hover:text-brand-accent transition-colors">Skills</a>
+                <a href="#contact" class="hover:text-brand-accent transition-colors">Contact</a>
+            </div>
+
+            <a href="#contact" class="hidden md:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-brand-accent rounded-lg hover:bg-brand-accentHover transition-all shadow-lg shadow-brand-accent/20">
+                Let's Collaborate
+            </a>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-slate-300 hover:text-white focus:outline-none" aria-label="Toggle navigation">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-card border-b border-brand-border px-6 py-6 space-y-4">
+            <a href="#home" class="block text-slate-200 hover:text-brand-accent font-medium">Home</a>
+            <a href="#about" class="block text-slate-200 hover:text-brand-accent font-medium">About</a>
+            <a href="#work" class="block text-slate-200 hover:text-brand-accent font-medium">Work</a>
+            <a href="#experience" class="block text-slate-200 hover:text-brand-accent font-medium">Experience</a>
+            <a href="#skills" class="block text-slate-200 hover:text-brand-accent font-medium">Skills</a>
+            <a href="#contact" class="block text-slate-200 hover:text-brand-accent font-medium">Contact</a>
+            <a href="#contact" class="block text-center w-full py-2.5 font-semibold text-white bg-brand-accent rounded-lg">Let's Collaborate</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-36 pb-20 md:pt-48 md:pb-32 max-w-6xl mx-auto px-6">
+        <div class="max-w-3xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-accent/10 border border-brand-accent/20 text-brand-accent text-xs font-semibold uppercase tracking-wider mb-6">
+                Project Manager @ Google
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight leading-[1.1] mb-6">
+                Scaling technical operations with intelligent automation.
+            </h1>
+            <p class="text-lg md:text-xl text-brand-textMuted leading-relaxed mb-8">
+                I eliminate operational friction through AI workflow agents, automated bug triage pipelines, and precise cross-functional execution across complex enterprise environments.
+            </p>
+            
+            <div class="flex flex-wrap items-center gap-4 mb-16">
+                <a href="#work" class="px-7 py-3.5 bg-brand-accent hover:bg-brand-accentHover text-white font-semibold rounded-lg transition-all shadow-lg shadow-brand-accent/25 flex items-center gap-2">
+                    <span>View My Work</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/anjanah-d-254009211" target="_blank" class="px-7 py-3.5 bg-brand-card hover:bg-slate-800 border border-brand-border text-slate-200 font-semibold rounded-lg transition-all">
+                    LinkedIn Profile
+                </a>
+            </div>
+
+            <!-- Impact Metrics Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-8 border-t border-brand-border">
+                <div class="p-4 rounded-xl bg-brand-card/50 border border-brand-border/60">
+                    <div class="text-3xl font-extrabold text-white mb-1">100%</div>
+                    <div class="text-sm text-brand-textMuted">Agile Sprint On-Time Delivery</div>
+                </div>
+                <div class="p-4 rounded-xl bg-brand-card/50 border border-brand-border/60">
+                    <div class="text-3xl font-extrabold text-brand-accent mb-1">75%</div>
+                    <div class="text-sm text-brand-textMuted">Manual Drag Reduction via Automation</div>
+                </div>
+                <div class="p-4 rounded-xl bg-brand-card/50 border border-brand-border/60">
+                    <div class="text-3xl font-extrabold text-white mb-1">700+</div>
+                    <div class="text-sm text-brand-textMuted">Data Quality Tables Mapped</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-brand-card/30 border-y border-brand-border">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+                <div class="md:col-span-4">
+                    <h2 class="text-3xl font-bold text-white tracking-tight mb-4">About Me</h2>
+                    <div class="w-12 h-1 bg-brand-accent rounded"></div>
+                </div>
+                <div class="md:col-span-8 space-y-6 text-slate-300 leading-relaxed text-lg">
+                    <p>
+                        Most operational bottlenecks do not stem from a lack of effort. They stem from manual drag, unmapped dependencies, and fragmented tools. My core philosophy as a Project Manager is simple: <strong class="text-white">if a process requires repetitive execution without creative human judgment, it should be automated.</strong>
+                    </p>
+                    <p>
+                        At Google across Android Privacy & Trust and Cloud Supply Chain Operations, I have systematically eliminated manual work. From engineering AI triage agents that autonomously resolve stale backlog items to writing custom SQL pipelines that clarify cross-team dependencies across hundreds of tables, my focus is always on engineering clarity out of complexity.
+                    </p>
+                    <p>
+                        I partner seamlessly with software engineers, product managers, and executive stakeholders to keep high-stakes programs moving toward non-negotiable deadlines.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="work" class="py-24 max-w-6xl mx-auto px-6">
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold text-white tracking-tight mb-3">Featured Case Studies</h2>
+            <p class="text-brand-textMuted text-lg">Key programs designed and executed to drive operational scale and automation.</p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-8">
+            <!-- Project 1 -->
+            <div class="bg-brand-card border border-brand-border rounded-2xl p-8 hover:border-slate-700 transition-all">
+                <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-accent px-3 py-1 rounded-full bg-brand-accent/10 border border-brand-accent/20">
+                        AI Agent & Workflow Optimization
+                    </span>
+                    <span class="text-sm text-brand-textMuted">Google Android Privacy & Trust</span>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-4">Autonomous AI Backlog Resolution Engine</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-6 text-sm">
+                    <div class="bg-brand-bg/60 p-4 rounded-xl border border-brand-border">
+                        <div class="font-semibold text-slate-400 mb-1">The Problem</div>
+                        <div class="text-slate-300">High volumes of judgment-light stale tickets were cluttering triage queues, consuming critical engineering hours.</div>
+                    </div>
+                    <div class="bg-brand-bg/60 p-4 rounded-xl border border-brand-border">
+                        <div class="font-semibold text-slate-400 mb-1">The Solution</div>
+                        <div class="text-slate-300">Architected an AI agent that automatically scans ticket metadata, identifies inactive threads, and resolves stale issues safely.</div>
+                    </div>
+                    <div class="bg-brand-bg/60 p-4 rounded-xl border border-brand-border">
+                        <div class="font-semibold text-brand-accent mb-1">Key Outcome</div>
+                        <div class="text-slate-300">Drastically reduced ticket backlog drag and recovered significant engineering bandwidth for core privacy audits.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="bg-brand-card border border-brand-border rounded-2xl p-8 hover:border-slate-700 transition-all">
+                <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-accent px-3 py-1 rounded-full bg-brand-accent/10 border border-brand-accent/20">
+                        Supply Chain Automation
+                    </span>
+                    <span class="text-sm text-brand-textMuted">Google Cloud Operations</span>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-4">Automated Email-to-Bug Alert Infrastructure</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-6 text-sm">
+                    <div class="bg-brand-bg/60 p-4 rounded-xl border border-brand-border">
+                        <div class="font-semibold text-slate-400 mb-1">The Problem</div>
+                        <div class="text-slate-300">Critical supply chain alert emails required manual parsing, leading to delayed issue creation and resolution bottlenecks.</div>
+                    </div>
+                    <div class="bg-brand-bg/60 p-4 rounded-xl border border-brand-border">
+                        <div class="font-semibold text-slate-400 mb-1">The Solution</div>
+                        <div class="text-slate-300">Designed an automated script pipeline that extracts telemetry from alert emails and generates structured bugs in real time.</div>
+                    </div>
+                    <div class="bg-brand-bg/60 p-4 rounded-xl border border-brand-border">
+                        <div class="font-semibold text-brand-accent mb-1">Key Outcome</div>
+                        <div class="text-slate-300">Slashed manual operational effort by 75% and accelerated mean issue resolution time by 48 hours.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="bg-brand-card border border-brand-border rounded-2xl p-8 hover:border-slate-700 transition-all">
+                <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-accent px-3 py-1 rounded-full bg-brand-accent/10 border border-brand-accent/20">
+                        Data Infrastructure & Governance
+                    </span>
+                    <span class="text-sm text-brand-textMuted">Google Cloud Operations</span>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-4">700+ Data Quality Table Dependency Mapping</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-6 text-sm">
+                    <div class="bg-brand-bg/60 p-4 rounded-xl border border-brand-border">
+                        <div class="font-semibold text-slate-400 mb-1">The Problem</div>
+                        <div class="text-slate-300">Fragmented data lineage across business groups caused cross-team friction and unpredicted downstream disruptions.</div>
+                    </div>
+                    <div class="bg-brand-bg/60 p-4 rounded-xl border border-brand-border">
+                        <div class="font-semibold text-slate-400 mb-1">The Solution</div>
+                        <div class="text-slate-300">Wrote complex SQL queries to map 700+ DQ tables directly to operational units, populating live Tableau tracking dashboards.</div>
+                    </div>
+                    <div class="bg-brand-bg/60 p-4 rounded-xl border border-brand-border">
+                        <div class="font-semibold text-brand-accent mb-1">Key Outcome</div>
+                        <div class="text-slate-300">Achieved 100% on-time sprint delivery across global cohorts and earned peer recognition bonuses for technical ownership.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-24 bg-brand-card/30 border-y border-brand-border">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="mb-16">
+                <h2 class="text-3xl font-bold text-white tracking-tight mb-3">Professional Experience</h2>
+                <p class="text-brand-textMuted text-lg">Proven leadership delivering complex programs and tooling in high-growth environments.</p>
+            </div>
+
+            <div class="space-y-12">
+                <!-- Role 1 -->
+                <div class="relative pl-8 border-l-2 border-brand-accent">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-brand-accent"></div>
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <h3 class="text-xl font-bold text-white">Project Manager <span class="text-brand-accent">@ Google</span></h3>
+                        <span class="text-sm text-brand-textMuted font-medium">Apr 2026 - Present | Android Privacy & Trust</span>
+                    </div>
+                    <ul class="mt-4 space-y-2 text-slate-300 list-disc list-inside text-base leading-relaxed">
+                        <li>Engineered an AI agent to identify and automatically resolve stale tickets, eliminating manual review overhead.</li>
+                        <li>Defined and tracked critical privacy health SLAs, providing leadership with real-time risk visibility.</li>
+                        <li>Coordinated weekly cross-functional bug triages across Engineering and Product teams to ensure zero SLA breaches.</li>
+                    </ul>
+                </div>
+
+                <!-- Role 2 -->
+                <div class="relative pl-8 border-l-2 border-slate-700">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-700"></div>
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <h3 class="text-xl font-bold text-white">Project Manager <span class="text-brand-accent">@ Google</span></h3>
+                        <span class="text-sm text-brand-textMuted font-medium">Feb 2025 - Apr 2026 | Cloud Supply Chain Operations</span>
+                    </div>
+                    <ul class="mt-4 space-y-2 text-slate-300 list-disc list-inside text-base leading-relaxed">
+                        <li>Directed Agile sprint execution across global teams, achieving a 100% on-time milestone delivery rate.</li>
+                        <li>Automated bug creation from system alert emails, reducing manual triage effort by 75% and accelerating fixes by 48 hours.</li>
+                        <li>Used SQL to query and map 700+ Data Quality tables to business functional groups, powering live Tableau dependency dashboards.</li>
+                        <li>Aligned internal engineers, product heads, and third-party vendors around unified User Acceptance Testing (UAT) criteria.</li>
+                        <li>Standardized ticket components and created centralized documentation repositories to streamline global workflows.</li>
+                    </ul>
+                </div>
+
+                <!-- Role 3 -->
+                <div class="relative pl-8 border-l-2 border-slate-700">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-700"></div>
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <h3 class="text-xl font-bold text-white">Research Intern <span class="text-slate-400">@ Pantech E-Learning & IIT Bhubaneswar</span></h3>
+                        <span class="text-sm text-brand-textMuted font-medium">Aug 2020 - Oct 2021</span>
+                    </div>
+                    <ul class="mt-4 space-y-2 text-slate-300 list-disc list-inside text-base leading-relaxed">
+                        <li>Executed sensor-data analytics using Python and MATLAB to extract insights for emerging IoT hardware frameworks.</li>
+                        <li>Published original research on precision CNC plotting systems in the IRJET (2022).</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 max-w-6xl mx-auto px-6">
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold text-white tracking-tight mb-3">Core Technical & Leadership Capabilities</h2>
+            <p class="text-brand-textMuted text-lg">A rounded balance of program governance, automation, and data analytics.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Skill Category 1 -->
+            <div class="bg-brand-card border border-brand-border rounded-xl p-6">
+                <h3 class="text-lg font-bold text-white mb-4 border-b border-brand-border pb-3 flex items-center gap-2">
+                    <svg class="w-5 h-5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 002 2h2a2 2 0 002-2"></path></svg>
+                    Program Governance
+                </h3>
+                <ul class="space-y-2 text-slate-300 text-sm">
+                    <li class="p-2 bg-brand-bg/50 rounded border border-brand-border/40">Agile & Scrum Delivery</li>
+                    <li class="p-2 bg-brand-bg/50 rounded border border-brand-border/40">Risk & Escalation Mitigation</li>
+                    <li class="p-2 bg-brand-bg/50 rounded border border-brand-border/40">Cross-Functional Alignment</li>
+                    <li class="p-2 bg-brand-bg/50 rounded border border-brand-border/40">Vendor & Partner Operations</li>
+                    <li class="p-2 bg-brand-bg/50 rounded border border-brand-border/40">Workflow & Process Optimization</li>
+                </ul>
+            </div>
+
+            <!-- Skill Category 2 -->
+            <div class="bg-brand-card border border-brand-border rounded-xl p-6">
+                <h3 class="text-lg font-bold text-white mb-4 border-b border-brand-border pb-3 flex items-center gap-2">
+                    <svg class="w-5 h-5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                    Automation & Technical Stack
+                </h3>
+                <ul class="space-y-2 text-slate-300 text-sm">
+                    <li class="p-2 bg-brand-bg/50 rounded border border-brand-border/40">SQL & Database Querying</li>
+                    <li class="p-2 bg-brand-bg/50 rounded border border-brand-border/40">Python Scripting</li>
+                    <li class="p-2 bg-brand-bg/50 rounded border border-brand-border/40">AI Agent Design & Prompting</li>
+                    <li class="p-2 bg-brand-bg/50 rounded border border-brand-border/40">Google Apps Script Automation</li>
+                    <li class="p-2 bg-brand-bg/50 rounded border border-brand-border/40">Tableau & Data Dashboards</li>
+                </ul>
+            </div>
+
+            <!-- Skill Category 3 -->
+            <div class="bg-brand-card border border-brand-border rounded-xl p-6">
+                <h3 class="text-lg font-bold text-white mb-4 border-b border-brand-border pb-3 flex items-center gap-2">
+                    <svg class="w-5 h-5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
+                    Certifications
+                </h3>
+                <ul class="space-y-2 text-slate-300 text-sm">
+                    <li class="p-2 bg-brand-bg/50 rounded border border-brand-border/40">Google Project Management Professional</li>
+                    <li class="p-2 bg-brand-bg/50 rounded border border-brand-border/40">Google Data Analytics Professional</li>
+                    <li class="p-2 bg-brand-bg/50 rounded border border-brand-border/40">IBM Cybersecurity Specialization</li>
+                    <li class="p-2 bg-brand-bg/50 rounded border border-brand-border/40">Google Digital Marketing & GenAI</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-brand-card/30 border-t border-brand-border">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-extrabold text-white tracking-tight mb-4">Ready to optimize your operational scale?</h2>
+            <p class="text-lg text-brand-textMuted max-w-2xl mx-auto mb-10">
+                Whether you need a Project Manager to build automated workflow tooling, map complex data dependencies, or drive cross-functional delivery, I am always open to discuss high-impact opportunities.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
+                <a href="mailto:anjanahsai19@gmail.com" class="w-full sm:w-auto px-8 py-4 bg-brand-accent hover:bg-brand-accentHover text-white font-bold rounded-xl transition-all shadow-xl shadow-brand-accent/20 flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 002-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    <span>Send Me an Email</span>
+                </a>
+                <a href="https://www.linkedin.com/in/anjanah-d-254009211" target="_blank" class="w-full sm:w-auto px-8 py-4 bg-brand-card hover:bg-slate-800 border border-brand-border text-slate-200 font-bold rounded-xl transition-all flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5 text-brand-accent" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    <span>Connect on LinkedIn</span>
+                </a>
+            </div>
+
+            <div class="text-sm text-slate-500">
+                Located in Bengaluru, India | Open to Global Hybrid & Remote Roles
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-brand-border text-center text-xs text-brand-textMuted">
+        <div class="max-w-6xl mx-auto px-6">
+            <p>© 2026 Anjanah D. Built with modern web standards and high-conversion design principles.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Script -->
+    <script>
+        // Mobile Navigation Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
